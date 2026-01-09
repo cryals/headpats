@@ -140,11 +140,11 @@ publishMods {
 		}
 	}
 
-	if (providers.gradleProperty('enjaraiGithubToken').present) {
-		github {
-			repository = property('mod_github')
-			accessToken = providers.gradleProperty('enjaraiGithubToken').get()
-
+	if (providers.gradleProperty('enjaraiCodebergToken').present) {
+		forgejo {
+			accessToken = providers.gradleProperty('enjaraiCodebergToken').get()
+			host(new URI("https://codeberg.org"))
+			repository = property('mod_codeberg')
 			commitish = property('git_branch')
 			tagName = project.version
 		}

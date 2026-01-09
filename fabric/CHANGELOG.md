@@ -1,1 +1,1 @@
-- Updated to 1.21.10. (Thank you @pq-on-tempe2!)
+- Updated to 1.21.11. (Thank you @pq-on-tempe2!)
