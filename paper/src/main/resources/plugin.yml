@@ -1,5 +1,6 @@
 name: headpats-sync-plugin
 version: '${version}'
 main: dev.enjarai.headpats.Headpats
-api-version: '1.21.4'
+api-version: '1.21.11'
+folia-supported: true
 authors: [enjarai]
